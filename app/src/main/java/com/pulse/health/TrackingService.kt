@@ -215,8 +215,7 @@ class TrackingService : Service(), SensorEventListener, TextToSpeech.OnInitListe
             .setSmallIcon(android.R.drawable.ic_menu_mylocation)
             .setContentTitle("$modeTitle  •  $stateTag")
             .setContentText(summaryLine)
-            .setStyle(NotificationCompat.BigTextStyle().bigText("$summaryLine
-Elev +${elevGainM.roundToInt()}m  •  GPS ±${lastAccuracyM.roundToInt()}m"))
+            .setStyle(NotificationCompat.BigTextStyle().bigText("$summaryLine \n Elev +${elevGainM.roundToInt()}m  •  GPS ±${lastAccuracyM.roundToInt()}m"))
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
             .setCategory(NotificationCompat.CATEGORY_SERVICE)
             .setOngoing(true)
