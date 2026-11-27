@@ -218,7 +218,7 @@ class TrackingService : Service(), SensorEventListener, TextToSpeech.OnInitListe
             .setStyle(NotificationCompat.BigTextStyle().bigText("$summaryLine
 Elev +${elevGainM.roundToInt()}m  •  GPS ±${lastAccuracyM.roundToInt()}m"))
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
-            .setCategory(NotificationCompat.CATEGORY_WORKOUT)
+            .setCategory(NotificationCompat.CATEGORY_SERVICE)
             .setOngoing(true)
             .setOnlyAlertOnce(true)
             .setContentIntent(openPi)
